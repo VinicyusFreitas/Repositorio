@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio profissional de Vinicyus Gabriel Coutinho de Freitas.">
+  <meta name="theme-color" content="#12141c">
+  <title>Vinicyus | Portfólio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="navegacao">
+    <div class="navegacao__conteudo">
+      <a href="#inicio" class="navegacao__marca" aria-label="Vinicyus, início">
+        <span id="nay-nome">Vinicyus</span><span class="navegacao__marca-icone">.</span>
+      </a>
+
+      <nav class="navegacao__links" id="menu-links" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="navegacao__acoes">
+        <button class="alternar-tema" id="alternar-tema" type="button" aria-label="Alternar tema" title="Alternar tema">
+          <svg class="icone icone--sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+          </svg>
+
+          <svg class="icone icone--lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"></path>
+          </svg>
+        </button>
+
+        <button class="navegacao__hamburguer" id="menu-hamburguer" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-links">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="destaque" id="inicio">
+      <div class="destaque__conteudo">
+        <p class="destaque__status">
+          <span class="destaque__status-ponto"></span>
+          <span id="texto-status">disponível para projetos</span>
+        </p>
+
+        <p class="destaque__saudacao">Olá, meu nome é</p>
+
+        <h1 class="destaque__titulo">
+          Vinicyus Gabriel<br>
+          <span class="destaque__titulo-nome">Coutinho de Freitas</span>
+        </h1>
+
+        <h2 class="destaque__cargo">
+          <span id="texto-cargo">desenvolvedor</span>
+          <span class="destaque__cursor">_</span>
+        </h2>
+
+        <p class="destaque__bio" id="destaque-bio">
+          Sou estudante da área de tecnologia e estagiário na Multiloja. Tenho interesse em aprender, desenvolver minhas habilidades e adquirir experiência profissional.
+        </p>
+
+        <div class="destaque__acoes">
+          <a href="#contato" class="botao botao--principal">
+            Entre em contato
+          </a>
+
+          <a href="curriculo_vinicyus.pdf" class="botao botao--transparente" id="destaque-curriculo" download="Curriculo-Vinicyus.pdf">
+            Baixar currículo
+          </a>
+        </div>
+
+        <ul class="destaque__redes" id="destaque-redes" aria-label="Redes sociais"></ul>
+      </div>
+
+      <div class="destaque__log" aria-label="Atividade dos projetos">
+        <div class="destaque__log-linha">
+          <span>vinicyus@portfolio</span>:~$ status
+        </div>
+
+        <div class="destaque__log-linha">> carregando perfil...</div>
+        <div class="destaque__log-linha" id="linha-log-1">> inicializando projetos...</div>
+        <div class="destaque__log-linha" id="linha-log-2">> verificando habilidades...</div>
+        <div class="destaque__log-linha" id="linha-log-3">> pronto<span class="destaque__log-cursor">_</span></div>
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <div class="cabecalho-secao">
+        <h2>Sobre mim</h2>
+        <p class="cabecalho-secao_subtitulo">
+          Um pouco sobre minha trajetória na tecnologia.
+        </p>
+      </div>
+
+      <div class="sobre__grade">
+        <div class="sobre__foto-moldura">Vinicyus</div>
+
+        <div class="sobre__conteudo">
+          <p id="sobre-paragrafo-1">
+            Atualmente, sou estudante do curso Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio.
+          </p>
+
+          <p id="sobre-paragrafo-2">
+            Busco aprimorar meus conhecimentos e desenvolver novas competências na área profissional e tecnológica.
+          </p>
+
+          <ul class="sobre__linha-tempo" id="sobre-linha-tempo"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="projetos" id="projetos">
+      <div class="cabecalho-secao">
+        <h2>Projetos</h2>
+        <p class="cabecalho-secao_subtitulo">
+          Alguns projetos que desenvolvi durante minha jornada de aprendizado.
+        </p>
+      </div>
+
+      <div class="projetos__filtros" id="projetos-filtros" aria-label="Filtrar projetos"></div>
+
+      <div class="projetos__linha-tempo" id="projetos-linha-tempo"></div>
+    </section>
+
+    <section class="habilidades" id="habilidades">
+      <div class="cabecalho-secao">
+        <h2>Habilidades</h2>
+        <p class="cabecalho-secao_subtitulo">
+          Tecnologias e ferramentas que estudo e utilizo.
+        </p>
+      </div>
+
+      <div class="habilidades__grupos" id="habilidades-grupos"></div>
+    </section>
+
+    <section class="contato" id="contato">
+      <button class="voltar-topo" id="voltar-topo" type="button" aria-label="Voltar ao topo">
+        ↑
+      </button>
+
+      <div class="contato__conteudo">
+        <h2>Vamos conversar?</h2>
+
+        <p>Entre em contato comigo pelos canais abaixo.</p>
+
+        <div class="contato__acoes">
+          <button class="botao botao--principal" id="copiar-email" type="button">
+            <span id="copiar-email-texto">Copiar e-mail</span>
+          </button>
+
+          <a href="curriculo_vinicyus.pdf" class="botao botao--transparente" id="contato-curriculo" download="Curriculo-Vinicyus.pdf">
+            Baixar currículo
+          </a>
+        </div>
+
+        <ul class="contato__redes" id="contato-redes" aria-label="Redes sociais"></ul>
+
+        <p id="mensagem-copia" aria-live="polite"></p>
+
+        <p class="contato__rodape-nota">
+          Obrigado por visitar meu portfólio.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>
+      © <span id="rodape-ano"></span>
+      <span id="rodape-nome">Vinicyus</span>.
+      Todos os direitos reservados.
+    </p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
